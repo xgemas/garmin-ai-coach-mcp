@@ -1,0 +1,13 @@
+{
+  "id": "synthetic-demonstration-plan",
+  "name": "Synthetic example of local plan storage; not a training prescription",
+  "starts_on": "2026-11-23",
+  "ends_on": "2026-11-29",
+  "sessions": [
+    {
+      "day": "2026-11-29",
+      "sport": "swimming",
+      "note": "Fictional swim session illustrating local plan storage."
+    }
+  ]
+}

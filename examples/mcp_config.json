@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "garmin-ai-coach": {
+      "command": "C:/path/to/garmin-ai-coach-mcp/.venv/Scripts/python.exe",
+      "args": [
+        "-m",
+        "garmin_ai_coach.server",
+        "--data-dir",
+        "C:/path/to/private-garmin-data"
+      ],
+      "env": {
+        "COACH_LOG_LEVEL": "WARNING",
+        "OTEL_SDK_DISABLED": "true"
+      }
+    }
+  }
+}

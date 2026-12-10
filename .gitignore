@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.venv*/
+venv/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.coverage*
+htmlcov/
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.env
+.aws/
+.azure/
+.ssh/
+auth.json
+tokens/
+.garminconnect/
+.garth/
+
+# Personal training data, exports, and local runtime state
+data/
+exports/
+private/
+local_*
+*.fit
+*.FIT
+*.tcx
+*.TCX
+*.gpx
+*.GPX
+*.db
+*.sqlite*
+*.log
+logs/
+stdout
+stderr
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Personal athlete configuration and local generated artifacts
+config/athlete.json
+config/athlete.*.json
+!config/athlete.example.json
+dist/
+.research/
+.ruff_cache/
+*.egg-info/
+# Explicitly generated fictional sample formats
+!sample_data/synthetic_*.fit
+!sample_data/synthetic_*.tcx
+!sample_data/synthetic_*.gpx

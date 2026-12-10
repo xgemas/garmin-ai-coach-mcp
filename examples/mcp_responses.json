@@ -1,0 +1,1804 @@
+{
+  "fixture": "SYNTHETIC ONLY",
+  "as_of": "2026-11-28",
+  "tools": {
+    "get_athlete_profile": {
+      "arguments": {},
+      "response": {
+        "generated_at": "2026-12-10T11:03:21.046661+00:00",
+        "synthetic_data_present": false,
+        "units": {
+          "duration_s": "s",
+          "elapsed_s": "s",
+          "distance_m": "m",
+          "power_w": "W",
+          "heart_rate_bpm": "bpm",
+          "speed_m_s": "m/s",
+          "cadence_rpm": "rpm",
+          "hrv_rmssd_ms": "ms",
+          "hrv_garmin_overnight_ms": "ms",
+          "resting_hr_bpm": "bpm",
+          "sleep_duration_s": "s",
+          "weight_kg": "kg",
+          "cycling_ftp_w": "W",
+          "run_threshold_pace_s_km": "s/km",
+          "vo2max_ml_kg_min": "mL/kg/min"
+        },
+        "kind": "user_configured",
+        "data": {
+          "age_years": null,
+          "sex": "unspecified",
+          "weight_kg": null,
+          "cycling_ftp_w": null,
+          "run_threshold_pace_s_km": null,
+          "run_threshold_hr_bpm": null,
+          "resting_hr_bpm": null,
+          "max_hr_bpm": null,
+          "vo2max_ml_kg_min": null,
+          "weekly_target_hours": null,
+          "timezone": "UTC",
+          "recently_returned_from_illness": false,
+          "schedule_constraints": {},
+          "race_goals": [],
+          "power_zone_upper_ftp_ratios": [
+            0.55,
+            0.75,
+            0.9,
+            1.05,
+            1.2,
+            1.5
+          ],
+          "hr_zone_upper_max_ratios": [
+            0.6,
+            0.7,
+            0.8,
+            0.9
+          ],
+          "hrv_baseline_days": 28,
+          "hrv_baseline_min_days": 14,
+          "hrv_recent_min_days": 3,
+          "max_sample_gap_s": 30.0,
+          "decoupling_min_duration_s": 1800.0,
+          "decoupling_min_coverage": 0.8,
+          "decoupling_max_power_cv": 0.15
+        }
+      }
+    },
+    "get_recent_activities": {
+      "arguments": {
+        "as_of": "2026-11-28",
+        "limit": 3
+      },
+      "response": {
+        "generated_at": "2026-12-10T11:03:21.053511+00:00",
+        "synthetic_data_present": true,
+        "units": {
+          "duration_s": "s",
+          "elapsed_s": "s",
+          "distance_m": "m",
+          "power_w": "W",
+          "heart_rate_bpm": "bpm",
+          "speed_m_s": "m/s",
+          "cadence_rpm": "rpm",
+          "hrv_rmssd_ms": "ms",
+          "hrv_garmin_overnight_ms": "ms",
+          "resting_hr_bpm": "bpm",
+          "sleep_duration_s": "s",
+          "weight_kg": "kg"
+        },
+        "start_date": "2026-11-01",
+        "end_date": "2026-11-28",
+        "timezone": "UTC",
+        "pagination": {
+          "limit": 3,
+          "offset": 0,
+          "total": 33,
+          "next_offset": 3
+        },
+        "data": [
+          {
+            "id": "b939f3ec-fa08-5a75-8a19-cdcaeecd0ce3",
+            "sport": "running",
+            "start_time": "2026-11-28T13:00:00.000000+00:00",
+            "original_timezone": "UTC",
+            "duration_s": 1200.0,
+            "duration_kind": "measured",
+            "elapsed_s": null,
+            "distance_m": 4000.0,
+            "distance_kind": "measured",
+            "avg_heart_rate_bpm": 150.0,
+            "avg_power_w": null,
+            "normalized_power_w": null,
+            "training_load": null,
+            "training_load_method": null,
+            "synthetic": 1,
+            "created_at": "2026-12-10T11:03:18.079275+00:00",
+            "updated_at": "2026-12-10T11:03:18.079275+00:00"
+          },
+          {
+            "id": "57ad6209-2d89-52e0-addf-d3bae841c58e",
+            "sport": "cycling",
+            "start_time": "2026-11-28T10:00:00.000000+00:00",
+            "original_timezone": "UTC",
+            "duration_s": 7200.0,
+            "duration_kind": "measured",
+            "elapsed_s": 7200.0,
+            "distance_m": 60000.0,
+            "distance_kind": "measured",
+            "avg_heart_rate_bpm": 140.0,
+            "avg_power_w": 200.0,
+            "normalized_power_w": 205.0,
+            "training_load": null,
+            "training_load_method": null,
+            "synthetic": 1,
+            "created_at": "2026-12-10T11:03:18.079275+00:00",
+            "updated_at": "2026-12-10T11:03:19.034834+00:00"
+          },
+          {
+            "id": "ce939120-13f4-58e3-ba29-c3c4383ec516",
+            "sport": "running",
+            "start_time": "2026-11-27T10:00:00.000000+00:00",
+            "original_timezone": "UTC",
+            "duration_s": 1800.0,
+            "duration_kind": "derived",
+            "elapsed_s": 1800.0,
+            "distance_m": 4447.803209341318,
+            "distance_kind": "estimate",
+            "avg_heart_rate_bpm": null,
+            "avg_power_w": null,
+            "normalized_power_w": null,
+            "training_load": null,
+            "training_load_method": null,
+            "synthetic": 1,
+            "created_at": "2026-12-10T11:03:19.151151+00:00",
+            "updated_at": "2026-12-10T11:03:19.151151+00:00"
+          }
+        ]
+      }
+    },
+    "get_activity_details": {
+      "arguments": {
+        "activity_id": "b939f3ec-fa08-5a75-8a19-cdcaeecd0ce3",
+        "sample_limit": 3,
+        "lap_limit": 3
+      },
+      "response": {
+        "generated_at": "2026-12-10T11:03:21.058887+00:00",
+        "synthetic_data_present": true,
+        "units": {
+          "duration_s": "s",
+          "elapsed_s": "s",
+          "distance_m": "m",
+          "power_w": "W",
+          "heart_rate_bpm": "bpm",
+          "speed_m_s": "m/s",
+          "cadence_rpm": "rpm",
+          "hrv_rmssd_ms": "ms",
+          "hrv_garmin_overnight_ms": "ms",
+          "resting_hr_bpm": "bpm",
+          "sleep_duration_s": "s",
+          "weight_kg": "kg"
+        },
+        "sample_pagination": {
+          "total": 0,
+          "limit": 3,
+          "offset": 0,
+          "next_offset": null
+        },
+        "lap_pagination": {
+          "total": 0,
+          "limit": 3,
+          "offset": 0,
+          "next_offset": null
+        },
+        "data": {
+          "activity": {
+            "id": "b939f3ec-fa08-5a75-8a19-cdcaeecd0ce3",
+            "sport": "running",
+            "start_time": "2026-11-28T13:00:00.000000+00:00",
+            "original_timezone": "UTC",
+            "duration_s": 1200.0,
+            "duration_kind": "measured",
+            "elapsed_s": null,
+            "distance_m": 4000.0,
+            "distance_kind": "measured",
+            "avg_heart_rate_bpm": 150.0,
+            "avg_power_w": null,
+            "normalized_power_w": null,
+            "training_load": null,
+            "training_load_method": null,
+            "synthetic": 1,
+            "created_at": "2026-12-10T11:03:18.079275+00:00",
+            "updated_at": "2026-12-10T11:03:18.079275+00:00"
+          },
+          "laps": [],
+          "samples": [],
+          "source_formats": [
+            "csv"
+          ]
+        }
+      }
+    },
+    "get_training_summary": {
+      "arguments": {
+        "as_of": "2026-11-28"
+      },
+      "response": {
+        "generated_at": "2026-12-10T11:03:21.065044+00:00",
+        "synthetic_data_present": true,
+        "units": {
+          "duration_s": "s",
+          "elapsed_s": "s",
+          "distance_m": "m",
+          "power_w": "W",
+          "heart_rate_bpm": "bpm",
+          "speed_m_s": "m/s",
+          "cadence_rpm": "rpm",
+          "hrv_rmssd_ms": "ms",
+          "hrv_garmin_overnight_ms": "ms",
+          "resting_hr_bpm": "bpm",
+          "sleep_duration_s": "s",
+          "weight_kg": "kg"
+        },
+        "window": {
+          "start_date": "2026-11-01",
+          "end_date": "2026-11-28",
+          "timezone": "UTC",
+          "day_assignment": "activity start date; cross-midnight sessions are not split"
+        },
+        "data": {
+          "weekly": [
+            {
+              "week_start": "2026-10-26",
+              "sports": {
+                "swimming": {
+                  "sessions": 1,
+                  "duration_s": 3600.0,
+                  "distance_m_observed": 2500.0,
+                  "sessions_with_distance": 1
+                },
+                "cycling": {
+                  "sessions": 0,
+                  "duration_s": 0,
+                  "distance_m_observed": null,
+                  "sessions_with_distance": 0
+                },
+                "running": {
+                  "sessions": 0,
+                  "duration_s": 0,
+                  "distance_m_observed": null,
+                  "sessions_with_distance": 0
+                },
+                "other": {
+                  "sessions": 0,
+                  "duration_s": 0,
+                  "distance_m_observed": null,
+                  "sessions_with_distance": 0
+                }
+              }
+            },
+            {
+              "week_start": "2026-11-02",
+              "sports": {
+                "swimming": {
+                  "sessions": 2,
+                  "duration_s": 6300.0,
+                  "distance_m_observed": 4300.0,
+                  "sessions_with_distance": 2
+                },
+                "running": {
+                  "sessions": 3,
+                  "duration_s": 6900.0,
+                  "distance_m_observed": 23000.0,
+                  "sessions_with_distance": 3
+                },
+                "cycling": {
+                  "sessions": 3,
+                  "duration_s": 16200.0,
+                  "distance_m_observed": 135000.0,
+                  "sessions_with_distance": 3
+                },
+                "other": {
+                  "sessions": 0,
+                  "duration_s": 0,
+                  "distance_m_observed": null,
+                  "sessions_with_distance": 0
+                }
+              }
+            },
+            {
+              "week_start": "2026-11-09",
+              "sports": {
+                "swimming": {
+                  "sessions": 2,
+                  "duration_s": 6300.0,
+                  "distance_m_observed": 4300.0,
+                  "sessions_with_distance": 2
+                },
+                "running": {
+                  "sessions": 3,
+                  "duration_s": 6900.0,
+                  "distance_m_observed": 23000.0,
+                  "sessions_with_distance": 3
+                },
+                "cycling": {
+                  "sessions": 3,
+                  "duration_s": 16200.0,
+                  "distance_m_observed": 135000.0,
+                  "sessions_with_distance": 3
+                },
+                "other": {
+                  "sessions": 0,
+                  "duration_s": 0,
+                  "distance_m_observed": null,
+                  "sessions_with_distance": 0
+                }
+              }
+            },
+            {
+              "week_start": "2026-11-16",
+              "sports": {
+                "swimming": {
+                  "sessions": 2,
+                  "duration_s": 6300.0,
+                  "distance_m_observed": 4300.0,
+                  "sessions_with_distance": 2
+                },
+                "running": {
+                  "sessions": 3,
+                  "duration_s": 6900.0,
+                  "distance_m_observed": 23000.0,
+                  "sessions_with_distance": 3
+                },
+                "cycling": {
+                  "sessions": 3,
+                  "duration_s": 16200.0,
+                  "distance_m_observed": 135000.0,
+                  "sessions_with_distance": 3
+                },
+                "other": {
+                  "sessions": 0,
+                  "duration_s": 0,
+                  "distance_m_observed": null,
+                  "sessions_with_distance": 0
+                }
+              }
+            },
+            {
+              "week_start": "2026-11-23",
+              "sports": {
+                "running": {
+                  "sessions": 4,
+                  "duration_s": 8700.0,
+                  "distance_m_observed": 27447.803209341317,
+                  "sessions_with_distance": 4
+                },
+                "cycling": {
+                  "sessions": 3,
+                  "duration_s": 16200.0,
+                  "distance_m_observed": 135000.0,
+                  "sessions_with_distance": 3
+                },
+                "swimming": {
+                  "sessions": 1,
+                  "duration_s": 2700.0,
+                  "distance_m_observed": 1800.0,
+                  "sessions_with_distance": 1
+                },
+                "other": {
+                  "sessions": 0,
+                  "duration_s": 0,
+                  "distance_m_observed": null,
+                  "sessions_with_distance": 0
+                }
+              }
+            }
+          ],
+          "frequency": {
+            "value": 8.25,
+            "unit": "sessions/week",
+            "kind": "derived"
+          },
+          "consistency": {
+            "logged_training_days": 25,
+            "calendar_days": 28,
+            "logged_day_fraction": 0.8929,
+            "longest_gap_without_logged_activity_days": 1,
+            "missing_log_days_are_not_assumed_rest_days": true
+          },
+          "duration_provenance": {
+            "measured": 32,
+            "derived": 1
+          },
+          "kind": "derived",
+          "coverage": "Imported activities only; missing exports are unknown."
+        }
+      }
+    },
+    "get_recovery_metrics": {
+      "arguments": {
+        "as_of": "2026-11-28"
+      },
+      "response": {
+        "generated_at": "2026-12-10T11:03:21.074812+00:00",
+        "synthetic_data_present": true,
+        "units": {
+          "duration_s": "s",
+          "elapsed_s": "s",
+          "distance_m": "m",
+          "power_w": "W",
+          "heart_rate_bpm": "bpm",
+          "speed_m_s": "m/s",
+          "cadence_rpm": "rpm",
+          "hrv_rmssd_ms": "ms",
+          "hrv_garmin_overnight_ms": "ms",
+          "resting_hr_bpm": "bpm",
+          "sleep_duration_s": "s",
+          "weight_kg": "kg"
+        },
+        "start_date": "2026-10-25",
+        "end_date": "2026-11-28",
+        "timezone": "UTC",
+        "data": {
+          "hrv_rmssd_ms": {
+            "unit": "ms",
+            "kind": "measured",
+            "observations": [
+              {
+                "day": "2026-10-25",
+                "value": 63.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-10-26",
+                "value": 64.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-10-27",
+                "value": 65.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-10-28",
+                "value": 66.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-10-29",
+                "value": 62.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-10-30",
+                "value": 63.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-10-31",
+                "value": 64.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-01",
+                "value": 65.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-02",
+                "value": 66.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-03",
+                "value": 62.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-04",
+                "value": 63.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-05",
+                "value": 64.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-06",
+                "value": 65.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-07",
+                "value": 66.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-08",
+                "value": 62.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-09",
+                "value": 63.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-10",
+                "value": 64.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-11",
+                "value": 65.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-12",
+                "value": 66.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-13",
+                "value": 62.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-14",
+                "value": 63.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-15",
+                "value": 64.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-16",
+                "value": 65.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-17",
+                "value": 66.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-18",
+                "value": 62.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-19",
+                "value": 63.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-20",
+                "value": 64.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-21",
+                "value": 65.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-22",
+                "value": 66.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-23",
+                "value": 62.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-24",
+                "value": 63.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-25",
+                "value": 64.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-26",
+                "value": 65.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-27",
+                "value": 49.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-28",
+                "value": 49.0,
+                "synthetic": 1
+              }
+            ],
+            "trend": {
+              "kind": "derived",
+              "method": "median; non-overlapping calendar windows",
+              "baseline_start": "2026-10-25",
+              "baseline_end": "2026-11-21",
+              "recent_start": "2026-11-22",
+              "recent_end": "2026-11-28",
+              "baseline_observed_days": 28,
+              "recent_observed_days": 7,
+              "baseline_median": 64.0,
+              "recent_median": 63.0,
+              "recent_mean": 59.714285714285715,
+              "difference": -1.0,
+              "change_percent": -1.56,
+              "status": "sufficient_data",
+              "missing_days_imputed": false
+            }
+          },
+          "resting_hr_bpm": {
+            "unit": "bpm",
+            "kind": "measured",
+            "observations": [
+              {
+                "day": "2026-10-25",
+                "value": 42.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-10-26",
+                "value": 43.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-10-27",
+                "value": 42.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-10-28",
+                "value": 43.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-10-29",
+                "value": 42.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-10-30",
+                "value": 43.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-10-31",
+                "value": 42.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-01",
+                "value": 43.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-02",
+                "value": 42.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-03",
+                "value": 43.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-04",
+                "value": 42.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-05",
+                "value": 43.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-06",
+                "value": 42.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-07",
+                "value": 43.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-08",
+                "value": 42.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-09",
+                "value": 43.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-10",
+                "value": 42.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-11",
+                "value": 43.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-12",
+                "value": 42.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-13",
+                "value": 43.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-14",
+                "value": 42.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-15",
+                "value": 43.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-16",
+                "value": 42.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-17",
+                "value": 43.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-18",
+                "value": 42.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-19",
+                "value": 43.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-20",
+                "value": 42.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-21",
+                "value": 43.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-22",
+                "value": 42.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-23",
+                "value": 43.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-24",
+                "value": 42.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-25",
+                "value": 43.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-26",
+                "value": 42.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-27",
+                "value": 47.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-28",
+                "value": 47.0,
+                "synthetic": 1
+              }
+            ],
+            "trend": {
+              "kind": "derived",
+              "method": "median; non-overlapping calendar windows",
+              "baseline_start": "2026-10-25",
+              "baseline_end": "2026-11-21",
+              "recent_start": "2026-11-22",
+              "recent_end": "2026-11-28",
+              "baseline_observed_days": 28,
+              "recent_observed_days": 7,
+              "baseline_median": 42.5,
+              "recent_median": 43.0,
+              "recent_mean": 43.714285714285715,
+              "difference": 0.5,
+              "change_percent": 1.18,
+              "status": "sufficient_data",
+              "missing_days_imputed": false
+            }
+          },
+          "hrv_garmin_overnight_ms": {
+            "unit": "ms",
+            "kind": "measured",
+            "observations": [],
+            "trend": {
+              "kind": "derived",
+              "method": "median; non-overlapping calendar windows",
+              "baseline_start": "2026-10-25",
+              "baseline_end": "2026-11-21",
+              "recent_start": "2026-11-22",
+              "recent_end": "2026-11-28",
+              "baseline_observed_days": 0,
+              "recent_observed_days": 0,
+              "baseline_median": null,
+              "recent_median": null,
+              "recent_mean": null,
+              "difference": null,
+              "change_percent": null,
+              "status": "insufficient_data",
+              "missing_days_imputed": false
+            }
+          },
+          "sleep_duration_s": {
+            "unit": "s",
+            "kind": "measured",
+            "observations": [
+              {
+                "day": "2026-10-25",
+                "value": 28000.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-10-26",
+                "value": 28600.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-10-27",
+                "value": 29200.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-10-28",
+                "value": 28000.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-10-29",
+                "value": 28600.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-10-30",
+                "value": 29200.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-10-31",
+                "value": 28000.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-01",
+                "value": 28600.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-02",
+                "value": 29200.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-03",
+                "value": 28000.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-04",
+                "value": 28600.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-05",
+                "value": 29200.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-06",
+                "value": 28000.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-07",
+                "value": 28600.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-08",
+                "value": 29200.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-09",
+                "value": 28000.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-10",
+                "value": 28600.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-11",
+                "value": 29200.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-12",
+                "value": 28000.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-13",
+                "value": 28600.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-14",
+                "value": 29200.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-15",
+                "value": 28000.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-16",
+                "value": 28600.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-17",
+                "value": 29200.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-18",
+                "value": 28000.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-19",
+                "value": 28600.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-20",
+                "value": 29200.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-21",
+                "value": 28000.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-22",
+                "value": 28600.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-23",
+                "value": 29200.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-24",
+                "value": 28000.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-25",
+                "value": 28600.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-26",
+                "value": 29200.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-27",
+                "value": 23000.0,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-28",
+                "value": 23000.0,
+                "synthetic": 1
+              }
+            ],
+            "trend": {
+              "kind": "derived",
+              "method": "median; non-overlapping calendar windows",
+              "baseline_start": "2026-10-25",
+              "baseline_end": "2026-11-21",
+              "recent_start": "2026-11-22",
+              "recent_end": "2026-11-28",
+              "baseline_observed_days": 28,
+              "recent_observed_days": 7,
+              "baseline_median": 28600.0,
+              "recent_median": 28600.0,
+              "recent_mean": 27085.714285714286,
+              "difference": 0.0,
+              "change_percent": 0.0,
+              "status": "sufficient_data",
+              "missing_days_imputed": false
+            }
+          },
+          "weight_kg": {
+            "unit": "kg",
+            "kind": "measured",
+            "observations": [
+              {
+                "day": "2026-10-25",
+                "value": 87.94,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-10-26",
+                "value": 87.93,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-10-27",
+                "value": 87.92,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-10-28",
+                "value": 87.91,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-10-29",
+                "value": 87.9,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-10-30",
+                "value": 87.89,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-10-31",
+                "value": 87.88,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-01",
+                "value": 87.87,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-02",
+                "value": 87.86,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-03",
+                "value": 87.85,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-04",
+                "value": 87.84,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-05",
+                "value": 87.83,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-06",
+                "value": 87.82,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-07",
+                "value": 87.81,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-08",
+                "value": 87.8,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-09",
+                "value": 87.79,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-10",
+                "value": 87.78,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-11",
+                "value": 87.77,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-12",
+                "value": 87.76,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-13",
+                "value": 87.75,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-14",
+                "value": 87.74,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-15",
+                "value": 87.73,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-16",
+                "value": 87.72,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-17",
+                "value": 87.71,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-18",
+                "value": 87.7,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-19",
+                "value": 87.69,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-20",
+                "value": 87.68,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-21",
+                "value": 87.67,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-22",
+                "value": 87.66,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-23",
+                "value": 87.65,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-24",
+                "value": 87.64,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-25",
+                "value": 87.63,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-26",
+                "value": 87.62,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-27",
+                "value": 87.61,
+                "synthetic": 1
+              },
+              {
+                "day": "2026-11-28",
+                "value": 87.6,
+                "synthetic": 1
+              }
+            ],
+            "trend": {
+              "kind": "derived",
+              "method": "median; non-overlapping calendar windows",
+              "baseline_start": "2026-10-25",
+              "baseline_end": "2026-11-21",
+              "recent_start": "2026-11-22",
+              "recent_end": "2026-11-28",
+              "baseline_observed_days": 28,
+              "recent_observed_days": 7,
+              "baseline_median": 87.805,
+              "recent_median": 87.63,
+              "recent_mean": 87.63,
+              "difference": -0.17500000000001137,
+              "change_percent": -0.2,
+              "status": "sufficient_data",
+              "missing_days_imputed": false
+            }
+          },
+          "coaching_context": {
+            "recently_returned_from_illness": false,
+            "interpretation": "Descriptive trends only; these metrics do not establish readiness or diagnose illness.",
+            "hrv_series": "Manual RMSSD and Garmin overnight HRV use separate baselines."
+          }
+        }
+      }
+    },
+    "get_cycling_analysis": {
+      "arguments": {
+        "as_of": "2026-11-28",
+        "limit": 3
+      },
+      "response": {
+        "generated_at": "2026-12-10T11:03:21.093127+00:00",
+        "synthetic_data_present": true,
+        "units": {
+          "duration_s": "s",
+          "elapsed_s": "s",
+          "distance_m": "m",
+          "power_w": "W",
+          "heart_rate_bpm": "bpm",
+          "speed_m_s": "m/s",
+          "cadence_rpm": "rpm",
+          "hrv_rmssd_ms": "ms",
+          "hrv_garmin_overnight_ms": "ms",
+          "resting_hr_bpm": "bpm",
+          "sleep_duration_s": "s",
+          "weight_kg": "kg"
+        },
+        "pagination": {
+          "limit": 3,
+          "offset": 0,
+          "total": 12,
+          "next_offset": 3
+        },
+        "ftp_basis": "current configured FTP",
+        "kind": "derived",
+        "data": [
+          {
+            "activity_id": "57ad6209-2d89-52e0-addf-d3bae841c58e",
+            "start_time": "2026-11-28T10:00:00.000000+00:00",
+            "avg_power_w": 200.0,
+            "ftp_w": null,
+            "power_zones": {
+              "value": null,
+              "reason": "Configure cycling FTP to calculate zones."
+            },
+            "decoupling": {
+              "value": 4.762,
+              "unit": "%",
+              "kind": "derived",
+              "method": "100 * (first_half_power_per_hr - second_half_power_per_hr) / first_half_power_per_hr",
+              "half_coverage_fractions": [
+                1.0,
+                1.0
+              ],
+              "power_coefficient_of_variation": 0.0,
+              "interpretation": "Positive values mean reduced power per heartbeat in the second half.",
+              "limitations": "Heat, terrain, hydration, fatigue and sensor quality can affect this metric."
+            },
+            "load": {
+              "value": null,
+              "unit": "unknown",
+              "kind": "estimate",
+              "method": "unavailable",
+              "reason": "No compatible reported load, NP+FTP, or mean HR+resting/max HR."
+            }
+          },
+          {
+            "activity_id": "9a6b6e02-a481-5d62-b5d6-b534d38fe2b8",
+            "start_time": "2026-11-25T10:00:00.000000+00:00",
+            "avg_power_w": 210.0,
+            "ftp_w": null,
+            "power_zones": {
+              "value": null,
+              "reason": "Configure cycling FTP to calculate zones."
+            },
+            "decoupling": {
+              "value": null,
+              "unit": "%",
+              "kind": "derived",
+              "reason": "Insufficient simultaneous power and HR coverage in each half.",
+              "half_coverage_fractions": [
+                0.0,
+                0.0
+              ]
+            },
+            "load": {
+              "value": null,
+              "unit": "unknown",
+              "kind": "estimate",
+              "method": "unavailable",
+              "reason": "No compatible reported load, NP+FTP, or mean HR+resting/max HR."
+            }
+          },
+          {
+            "activity_id": "995df750-362d-5ffb-a7d5-4eca159e771d",
+            "start_time": "2026-11-24T10:00:00.000000+00:00",
+            "avg_power_w": 185.0,
+            "ftp_w": null,
+            "power_zones": {
+              "value": null,
+              "reason": "Configure cycling FTP to calculate zones."
+            },
+            "decoupling": {
+              "value": null,
+              "unit": "%",
+              "kind": "derived",
+              "reason": "Insufficient simultaneous power and HR coverage in each half.",
+              "half_coverage_fractions": [
+                0.0,
+                0.0
+              ]
+            },
+            "load": {
+              "value": null,
+              "unit": "unknown",
+              "kind": "estimate",
+              "method": "unavailable",
+              "reason": "No compatible reported load, NP+FTP, or mean HR+resting/max HR."
+            }
+          }
+        ]
+      }
+    },
+    "get_running_analysis": {
+      "arguments": {
+        "as_of": "2026-11-28"
+      },
+      "response": {
+        "generated_at": "2026-12-10T11:03:21.102595+00:00",
+        "synthetic_data_present": true,
+        "units": {
+          "duration_s": "s",
+          "elapsed_s": "s",
+          "distance_m": "m",
+          "power_w": "W",
+          "heart_rate_bpm": "bpm",
+          "speed_m_s": "m/s",
+          "cadence_rpm": "rpm",
+          "hrv_rmssd_ms": "ms",
+          "hrv_garmin_overnight_ms": "ms",
+          "resting_hr_bpm": "bpm",
+          "sleep_duration_s": "s",
+          "weight_kg": "kg"
+        },
+        "kind": "derived",
+        "window": {
+          "start_date": "2026-11-01",
+          "end_date": "2026-11-28",
+          "timezone": "UTC",
+          "day_assignment": "activity start date; cross-midnight sessions are not split"
+        },
+        "limitations": "Pace/HR trends are not adjusted for terrain, weather, intervals or pool/open-water conditions.",
+        "data": {
+          "weekly": [
+            {
+              "week_start": "2026-11-02",
+              "sessions": 3,
+              "duration_s": 6900.0,
+              "distance_m_observed": 23000.0,
+              "sessions_with_distance": 3,
+              "pace": {
+                "value": 300.0,
+                "unit": "s/km",
+                "kind": "derived"
+              },
+              "duration_weighted_hr": {
+                "value": 151.1304347826087,
+                "unit": "bpm",
+                "kind": "derived"
+              },
+              "hr_covered_duration_s": 6900.0
+            },
+            {
+              "week_start": "2026-11-09",
+              "sessions": 3,
+              "duration_s": 6900.0,
+              "distance_m_observed": 23000.0,
+              "sessions_with_distance": 3,
+              "pace": {
+                "value": 300.0,
+                "unit": "s/km",
+                "kind": "derived"
+              },
+              "duration_weighted_hr": {
+                "value": 151.1304347826087,
+                "unit": "bpm",
+                "kind": "derived"
+              },
+              "hr_covered_duration_s": 6900.0
+            },
+            {
+              "week_start": "2026-11-16",
+              "sessions": 3,
+              "duration_s": 6900.0,
+              "distance_m_observed": 23000.0,
+              "sessions_with_distance": 3,
+              "pace": {
+                "value": 300.0,
+                "unit": "s/km",
+                "kind": "derived"
+              },
+              "duration_weighted_hr": {
+                "value": 151.1304347826087,
+                "unit": "bpm",
+                "kind": "derived"
+              },
+              "hr_covered_duration_s": 6900.0
+            },
+            {
+              "week_start": "2026-11-23",
+              "sessions": 4,
+              "duration_s": 8700.0,
+              "distance_m_observed": 27447.803209341317,
+              "sessions_with_distance": 4,
+              "pace": {
+                "value": 316.97,
+                "unit": "s/km",
+                "kind": "derived"
+              },
+              "duration_weighted_hr": {
+                "value": 151.1304347826087,
+                "unit": "bpm",
+                "kind": "derived"
+              },
+              "hr_covered_duration_s": 6900.0
+            }
+          ],
+          "hr_intensity_distribution": {
+            "kind": "derived",
+            "basis": "configured maximum HR ratios; current profile",
+            "max_hr_bpm": null,
+            "upper_ratios": [
+              0.6,
+              0.7,
+              0.8,
+              0.9
+            ],
+            "zone_seconds": null,
+            "observed_seconds": 0.0,
+            "timeline_seconds": 0.0,
+            "coverage_fraction": null
+          }
+        }
+      }
+    },
+    "get_swimming_analysis": {
+      "arguments": {
+        "as_of": "2026-11-28"
+      },
+      "response": {
+        "generated_at": "2026-12-10T11:03:21.110525+00:00",
+        "synthetic_data_present": true,
+        "units": {
+          "duration_s": "s",
+          "elapsed_s": "s",
+          "distance_m": "m",
+          "power_w": "W",
+          "heart_rate_bpm": "bpm",
+          "speed_m_s": "m/s",
+          "cadence_rpm": "rpm",
+          "hrv_rmssd_ms": "ms",
+          "hrv_garmin_overnight_ms": "ms",
+          "resting_hr_bpm": "bpm",
+          "sleep_duration_s": "s",
+          "weight_kg": "kg"
+        },
+        "kind": "derived",
+        "window": {
+          "start_date": "2026-11-01",
+          "end_date": "2026-11-28",
+          "timezone": "UTC",
+          "day_assignment": "activity start date; cross-midnight sessions are not split"
+        },
+        "limitations": "Pace/HR trends are not adjusted for terrain, weather, intervals or pool/open-water conditions.",
+        "data": {
+          "weekly": [
+            {
+              "week_start": "2026-10-26",
+              "sessions": 1,
+              "duration_s": 3600.0,
+              "distance_m_observed": 2500.0,
+              "sessions_with_distance": 1,
+              "pace": {
+                "value": 144.0,
+                "unit": "s/100m",
+                "kind": "derived"
+              },
+              "duration_weighted_hr": {
+                "value": null,
+                "unit": "bpm",
+                "kind": "derived"
+              },
+              "hr_covered_duration_s": 0
+            },
+            {
+              "week_start": "2026-11-02",
+              "sessions": 2,
+              "duration_s": 6300.0,
+              "distance_m_observed": 4300.0,
+              "sessions_with_distance": 2,
+              "pace": {
+                "value": 146.51,
+                "unit": "s/100m",
+                "kind": "derived"
+              },
+              "duration_weighted_hr": {
+                "value": null,
+                "unit": "bpm",
+                "kind": "derived"
+              },
+              "hr_covered_duration_s": 0
+            },
+            {
+              "week_start": "2026-11-09",
+              "sessions": 2,
+              "duration_s": 6300.0,
+              "distance_m_observed": 4300.0,
+              "sessions_with_distance": 2,
+              "pace": {
+                "value": 146.51,
+                "unit": "s/100m",
+                "kind": "derived"
+              },
+              "duration_weighted_hr": {
+                "value": null,
+                "unit": "bpm",
+                "kind": "derived"
+              },
+              "hr_covered_duration_s": 0
+            },
+            {
+              "week_start": "2026-11-16",
+              "sessions": 2,
+              "duration_s": 6300.0,
+              "distance_m_observed": 4300.0,
+              "sessions_with_distance": 2,
+              "pace": {
+                "value": 146.51,
+                "unit": "s/100m",
+                "kind": "derived"
+              },
+              "duration_weighted_hr": {
+                "value": null,
+                "unit": "bpm",
+                "kind": "derived"
+              },
+              "hr_covered_duration_s": 0
+            },
+            {
+              "week_start": "2026-11-23",
+              "sessions": 1,
+              "duration_s": 2700.0,
+              "distance_m_observed": 1800.0,
+              "sessions_with_distance": 1,
+              "pace": {
+                "value": 150.0,
+                "unit": "s/100m",
+                "kind": "derived"
+              },
+              "duration_weighted_hr": {
+                "value": null,
+                "unit": "bpm",
+                "kind": "derived"
+              },
+              "hr_covered_duration_s": 0
+            }
+          ]
+        }
+      }
+    },
+    "get_training_load": {
+      "arguments": {
+        "as_of": "2026-11-28"
+      },
+      "response": {
+        "generated_at": "2026-12-10T11:03:21.119167+00:00",
+        "synthetic_data_present": true,
+        "units": {
+          "duration_s": "s",
+          "elapsed_s": "s",
+          "distance_m": "m",
+          "power_w": "W",
+          "heart_rate_bpm": "bpm",
+          "speed_m_s": "m/s",
+          "cadence_rpm": "rpm",
+          "hrv_rmssd_ms": "ms",
+          "hrv_garmin_overnight_ms": "ms",
+          "resting_hr_bpm": "bpm",
+          "sleep_duration_s": "s",
+          "weight_kg": "kg"
+        },
+        "window": {
+          "start_date": "2026-11-01",
+          "end_date": "2026-11-28",
+          "timezone": "UTC",
+          "day_assignment": "activity start date; cross-midnight sessions are not split"
+        },
+        "limitations": "Different load methods are never summed together. No fitness, fatigue or injury prediction.",
+        "data": {
+          "rolling_7_days": {
+            "loads_by_method": {},
+            "sessions": 9,
+            "sessions_without_load": 9,
+            "observed_duration": {
+              "value": 31200.0,
+              "unit": "s",
+              "kind": "derived"
+            },
+            "completeness": "Unknown; only imported activities are represented."
+          },
+          "rolling_28_days": {
+            "loads_by_method": {},
+            "sessions": 33,
+            "sessions_without_load": 33,
+            "observed_duration": {
+              "value": 119400.0,
+              "unit": "s",
+              "kind": "derived"
+            },
+            "completeness": "Unknown; only imported activities are represented."
+          }
+        }
+      }
+    },
+    "get_data_quality_status": {
+      "arguments": {},
+      "response": {
+        "generated_at": "2026-12-10T11:03:21.125030+00:00",
+        "synthetic_data_present": true,
+        "units": {
+          "duration_s": "s",
+          "elapsed_s": "s",
+          "distance_m": "m",
+          "power_w": "W",
+          "heart_rate_bpm": "bpm",
+          "speed_m_s": "m/s",
+          "cadence_rpm": "rpm",
+          "hrv_rmssd_ms": "ms",
+          "hrv_garmin_overnight_ms": "ms",
+          "resting_hr_bpm": "bpm",
+          "sleep_duration_s": "s",
+          "weight_kg": "kg"
+        },
+        "data": {
+          "status": "ready",
+          "schema_version": 1,
+          "activities": 49,
+          "latest_activity_utc": "2026-11-29T10:00:00.000000+00:00",
+          "activity_samples": 1083,
+          "activities_with_samples": 3,
+          "missing_activity_measurements": {
+            "distance_m": 0,
+            "avg_heart_rate_bpm": 13,
+            "avg_power_w": 0
+          },
+          "daily_metrics": {
+            "hrv_rmssd_ms": {
+              "observed_days": 42,
+              "latest_day": "2026-11-29"
+            },
+            "resting_hr_bpm": {
+              "observed_days": 42,
+              "latest_day": "2026-11-29"
+            },
+            "hrv_garmin_overnight_ms": {
+              "observed_days": 0,
+              "latest_day": null
+            },
+            "sleep_duration_s": {
+              "observed_days": 42,
+              "latest_day": "2026-11-29"
+            },
+            "weight_kg": {
+              "observed_days": 42,
+              "latest_day": "2026-11-29"
+            }
+          },
+          "synthetic_activities": 49,
+          "synthetic_daily_values": 168,
+          "recent_syncs": [
+            {
+              "id": 5,
+              "provider": "manual",
+              "status": "completed",
+              "completed_at": "2026-12-10T11:03:19.157576+00:00",
+              "activities_added": 1,
+              "activities_merged": 0,
+              "daily_values_added": 0,
+              "warning_count": 2,
+              "error_code": null
+            },
+            {
+              "id": 4,
+              "provider": "manual",
+              "status": "completed",
+              "completed_at": "2026-12-10T11:03:19.104790+00:00",
+              "activities_added": 0,
+              "activities_merged": 1,
+              "daily_values_added": 0,
+              "warning_count": 0,
+              "error_code": null
+            },
+            {
+              "id": 3,
+              "provider": "manual",
+              "status": "completed",
+              "completed_at": "2026-12-10T11:03:19.049055+00:00",
+              "activities_added": 0,
+              "activities_merged": 1,
+              "daily_values_added": 0,
+              "warning_count": 0,
+              "error_code": null
+            },
+            {
+              "id": 2,
+              "provider": "manual",
+              "status": "completed",
+              "completed_at": "2026-12-10T11:03:18.122442+00:00",
+              "activities_added": 0,
+              "activities_merged": 0,
+              "daily_values_added": 168,
+              "warning_count": 0,
+              "error_code": null
+            },
+            {
+              "id": 1,
+              "provider": "manual",
+              "status": "completed",
+              "completed_at": "2026-12-10T11:03:18.088331+00:00",
+              "activities_added": 48,
+              "activities_merged": 0,
+              "daily_values_added": 0,
+              "warning_count": 0,
+              "error_code": null
+            }
+          ],
+          "official_provider_configured": false,
+          "official_live_access_verified": false,
+          "official_access_last_verified_at": null,
+          "coverage": "Unknown outside imported files or completed sync windows."
+        }
+      }
+    }
+  }
+}

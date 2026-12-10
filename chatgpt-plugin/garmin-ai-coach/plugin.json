@@ -1,0 +1,33 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "Garmin AI Coach contributors"
+  },
+  "description": "Read-only training and recovery insights from your own local Garmin data.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "brandColor": "#0E7490",
+        "brandColorDark": "#22D3EE",
+        "capabilities": [],
+        "category": "Data & Analytics",
+        "composerIcon": "./assets/coach-light.svg",
+        "composerIconDark": "./assets/coach-dark.svg",
+        "defaultPrompt": [
+          "Review my recent training and recovery using the available data.",
+          "Analyze my cycling power zones and steady-ride heart-rate drift.",
+          "Check my data quality before we discuss next week's training."
+        ],
+        "developerName": "Garmin AI Coach contributors",
+        "displayName": "Garmin AI Coach",
+        "logo": "./assets/coach-light.svg",
+        "logoDark": "./assets/coach-dark.svg",
+        "longDescription": "Explore swimming, cycling, running, training load and recovery from your own local database. Ten read-only tools keep missingness, estimates and coverage explicit. Configure your own MCP connection. Independent project; not affiliated with or endorsed by Garmin.",
+        "shortDescription": "Local training insights"
+      },
+      "requires_local_executor": false
+    }
+  },
+  "name": "garmin-ai-coach",
+  "version": "0.2.0"
+}

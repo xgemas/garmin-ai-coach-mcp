@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "garmin-ai-coach": {
+      "type": "streamable-http",
+      "headers": {},
+      "extensions": {
+        "com.openai": {
+          "tunnelId": "YOUR_GARMIN_TUNNEL_ID",
+          "auth": {
+            "type": "none"
+          }
+        }
+      }
+    }
+  }
+}

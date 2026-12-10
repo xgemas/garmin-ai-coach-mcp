@@ -1,0 +1,16 @@
+{
+  "age_years": null,
+  "weight_kg": null,
+  "cycling_ftp_w": null,
+  "run_threshold_pace_s_km": null,
+  "run_threshold_hr_bpm": null,
+  "resting_hr_bpm": null,
+  "max_hr_bpm": null,
+  "vo2max_ml_kg_min": null,
+  "weekly_target_hours": null,
+  "sex": "unspecified",
+  "timezone": "UTC",
+  "recently_returned_from_illness": false,
+  "schedule_constraints": {},
+  "race_goals": []
+}
